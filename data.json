@@ -1,0 +1,512 @@
+[
+  {
+    "card1": {
+      "base": "go",
+      "past": "went",
+      "translation": { "ru": "идти", "ua": "йти" },
+      "sentence": "I went to school yesterday"
+    },
+    "card2": {
+      "base": "eat",
+      "past": "ate",
+      "translation": { "ru": "есть", "ua": "їсти" },
+      "sentence": "I eat breakfast every day"
+    },
+    "answer": "past"
+  },
+  {
+    "card1": {
+      "base": "see",
+      "past": "saw",
+      "translation": { "ru": "видеть", "ua": "бачити" },
+      "sentence": "I see a cat now"
+    },
+    "card2": {
+      "base": "play",
+      "past": "played",
+      "translation": { "ru": "играть", "ua": "грати" },
+      "sentence": "I played football yesterday"
+    },
+    "answer": "present"
+  },
+  {
+    "card1": {
+      "base": "write",
+      "past": "wrote",
+      "translation": { "ru": "писать", "ua": "писати" },
+      "sentence": "I will write a letter tomorrow"
+    },
+    "card2": {
+      "base": "run",
+      "past": "ran",
+      "translation": { "ru": "бегать", "ua": "бігати" },
+      "sentence": "I run in the park"
+    },
+    "answer": "future"
+  },
+  {
+    "card1": {
+      "base": "take",
+      "past": "took",
+      "translation": { "ru": "брать", "ua": "брати" },
+      "sentence": "I took a photo yesterday"
+    },
+    "card2": {
+      "base": "make",
+      "past": "made",
+      "translation": { "ru": "делать", "ua": "робити" },
+      "sentence": "I make coffee every morning"
+    },
+    "answer": "past"
+  },
+  {
+    "card1": {
+      "base": "drink",
+      "past": "drank",
+      "translation": { "ru": "пить", "ua": "пити" },
+      "sentence": "I drink water now"
+    },
+    "card2": {
+      "base": "read",
+      "past": "read",
+      "translation": { "ru": "читать", "ua": "читати" },
+      "sentence": "I read books yesterday"
+    },
+    "answer": "present"
+  },
+  {
+    "card1": {
+      "base": "buy",
+      "past": "bought",
+      "translation": { "ru": "покупать", "ua": "купувати" },
+      "sentence": "I will buy a phone tomorrow"
+    },
+    "card2": {
+      "base": "go",
+      "past": "went",
+      "translation": { "ru": "идти", "ua": "йти" },
+      "sentence": "I go to school"
+    },
+    "answer": "future"
+  },
+  {
+    "card1": {
+      "base": "see",
+      "past": "saw",
+      "translation": { "ru": "видеть", "ua": "бачити" },
+      "sentence": "She saw a movie yesterday"
+    },
+    "card2": {
+      "base": "eat",
+      "past": "ate",
+      "translation": { "ru": "есть", "ua": "їсти" },
+      "sentence": "She eats lunch now"
+    },
+    "answer": "past"
+  },
+  {
+    "card1": {
+      "base": "play",
+      "past": "played",
+      "translation": { "ru": "играть", "ua": "грати" },
+      "sentence": "They will play tomorrow"
+    },
+    "card2": {
+      "base": "run",
+      "past": "ran",
+      "translation": { "ru": "бегать", "ua": "бігати" },
+      "sentence": "They run every day"
+    },
+    "answer": "future"
+  },
+  {
+    "card1": {
+      "base": "write",
+      "past": "wrote",
+      "translation": { "ru": "писать", "ua": "писати" },
+      "sentence": "He writes a message now"
+    },
+    "card2": {
+      "base": "take",
+      "past": "took",
+      "translation": { "ru": "брать", "ua": "брати" },
+      "sentence": "He took a book yesterday"
+    },
+    "answer": "present"
+  },
+  {
+    "card1": {
+      "base": "make",
+      "past": "made",
+      "translation": { "ru": "делать", "ua": "робити" },
+      "sentence": "We made dinner yesterday"
+    },
+    "card2": {
+      "base": "drink",
+      "past": "drank",
+      "translation": { "ru": "пить", "ua": "пити" },
+      "sentence": "We drink tea every evening"
+    },
+    "answer": "past"
+  },
+{
+  "card1": {
+    "base": "come",
+    "past": "came",
+    "translation": { "ru": "приходить", "ua": "приходити" },
+    "sentence": "I came home late yesterday"
+  },
+  "card2": {
+    "base": "sleep",
+    "past": "slept",
+    "translation": { "ru": "спать", "ua": "спати" },
+    "sentence": "I sleep 8 hours every day"
+  },
+  "answer": "past"
+},
+{
+  "card1": {
+    "base": "build",
+    "past": "built",
+    "translation": { "ru": "строить", "ua": "будувати" },
+    "sentence": "They build houses now"
+  },
+  "card2": {
+    "base": "drive",
+    "past": "drove",
+    "translation": { "ru": "водить", "ua": "керувати" },
+    "sentence": "They drove to the city yesterday"
+  },
+  "answer": "present"
+},
+{
+  "card1": {
+    "base": "learn",
+    "past": "learned",
+    "translation": { "ru": "учить", "ua": "вчити" },
+    "sentence": "I will learn English tomorrow"
+  },
+  "card2": {
+    "base": "watch",
+    "past": "watched",
+    "translation": { "ru": "смотреть", "ua": "дивитися" },
+    "sentence": "I watch videos every day"
+  },
+  "answer": "future"
+},
+{
+  "card1": {
+    "base": "find",
+    "past": "found",
+    "translation": { "ru": "находить", "ua": "знаходити" },
+    "sentence": "She found her keys yesterday"
+  },
+  "card2": {
+    "base": "open",
+    "past": "opened",
+    "translation": { "ru": "открывать", "ua": "відкривати" },
+    "sentence": "She opens the door now"
+  },
+  "answer": "past"
+},
+{
+  "card1": {
+    "base": "talk",
+    "past": "talked",
+    "translation": { "ru": "говорить", "ua": "говорити" },
+    "sentence": "We talk every evening"
+  },
+  "card2": {
+    "base": "meet",
+    "past": "met",
+    "translation": { "ru": "встречать", "ua": "зустрічати" },
+    "sentence": "We met our friends yesterday"
+  },
+  "answer": "present"
+},
+{
+  "card1": {
+    "base": "call",
+    "past": "called",
+    "translation": { "ru": "звонить", "ua": "дзвонити" },
+    "sentence": "I will call you later"
+  },
+  "card2": {
+    "base": "send",
+    "past": "sent",
+    "translation": { "ru": "отправлять", "ua": "надсилати" },
+    "sentence": "I send messages every day"
+  },
+  "answer": "future"
+},
+{
+  "card1": {
+    "base": "begin",
+    "past": "began",
+    "translation": { "ru": "начинать", "ua": "починати" },
+    "sentence": "The lesson began yesterday"
+  },
+  "card2": {
+    "base": "finish",
+    "past": "finished",
+    "translation": { "ru": "заканчивать", "ua": "закінчувати" },
+    "sentence": "The lesson finishes now"
+  },
+  "answer": "past"
+},
+{
+  "card1": {
+    "base": "break",
+    "past": "broke",
+    "translation": { "ru": "ломать", "ua": "ламати" },
+    "sentence": "He broke his phone yesterday"
+  },
+  "card2": {
+    "base": "fix",
+    "past": "fixed",
+    "translation": { "ru": "чинить", "ua": "ремонтувати" },
+    "sentence": "He fixes things at home"
+  },
+  "answer": "past"
+},
+{
+  "card1": {
+    "base": "clean",
+    "past": "cleaned",
+    "translation": { "ru": "чистить", "ua": "чистити" },
+    "sentence": "She cleans her room every day"
+  },
+  "card2": {
+    "base": "wash",
+    "past": "washed",
+    "translation": { "ru": "мыть", "ua": "мити" },
+    "sentence": "She washed the dishes yesterday"
+  },
+  "answer": "present"
+},
+{
+  "card1": {
+    "base": "travel",
+    "past": "traveled",
+    "translation": { "ru": "путешествовать", "ua": "подорожувати" },
+    "sentence": "We will travel next summer"
+  },
+  "card2": {
+    "base": "stay",
+    "past": "stayed",
+    "translation": { "ru": "оставаться", "ua": "залишатися" },
+    "sentence": "We stay at home now"
+  },
+  "answer": "future"
+},
+{
+  "card1": {
+    "base": "lose",
+    "past": "lost",
+    "translation": { "ru": "терять", "ua": "втрачати" },
+    "sentence": "I lost my wallet yesterday"
+  },
+  "card2": {
+    "base": "keep",
+    "past": "kept",
+    "translation": { "ru": "держать", "ua": "тримати" },
+    "sentence": "I keep my phone in my pocket"
+  },
+  "answer": "past"
+},
+{
+  "card1": {
+    "base": "cook",
+    "past": "cooked",
+    "translation": { "ru": "готовить", "ua": "готувати" },
+    "sentence": "They cook dinner every evening"
+  },
+  "card2": {
+    "base": "order",
+    "past": "ordered",
+    "translation": { "ru": "заказывать", "ua": "замовляти" },
+    "sentence": "They ordered pizza yesterday"
+  },
+  "answer": "present"
+},
+{
+  "card1": {
+    "base": "start",
+    "past": "started",
+    "translation": { "ru": "начинать", "ua": "починати" },
+    "sentence": "The game will start soon"
+  },
+  "card2": {
+    "base": "end",
+    "past": "ended",
+    "translation": { "ru": "заканчивать", "ua": "закінчувати" },
+    "sentence": "The game ends now"
+  },
+  "answer": "future"
+},
+{
+  "card1": {
+    "base": "give",
+    "past": "gave",
+    "translation": { "ru": "давать", "ua": "давати" },
+    "sentence": "She gave me a gift yesterday"
+  },
+  "card2": {
+    "base": "take",
+    "past": "took",
+    "translation": { "ru": "брать", "ua": "брати" },
+    "sentence": "She takes the bus every day"
+  },
+  "answer": "past"
+},
+{
+  "card1": {
+    "base": "hear",
+    "past": "heard",
+    "translation": { "ru": "слышать", "ua": "чути" },
+    "sentence": "I heard a strange noise yesterday"
+  },
+  "card2": {
+    "base": "listen",
+    "past": "listened",
+    "translation": { "ru": "слушать", "ua": "слухати" },
+    "sentence": "I listen to music every day"
+  },
+  "answer": "past"
+},
+{
+  "card1": {
+    "base": "study",
+    "past": "studied",
+    "translation": { "ru": "учиться", "ua": "вчитися" },
+    "sentence": "He studies English now"
+  },
+  "card2": {
+    "base": "finish",
+    "past": "finished",
+    "translation": { "ru": "заканчивать", "ua": "закінчувати" },
+    "sentence": "He finished his homework yesterday"
+  },
+  "answer": "present"
+},
+{
+  "card1": {
+    "base": "visit",
+    "past": "visited",
+    "translation": { "ru": "посещать", "ua": "відвідувати" },
+    "sentence": "We will visit our friends tomorrow"
+  },
+  "card2": {
+    "base": "stay",
+    "past": "stayed",
+    "translation": { "ru": "оставаться", "ua": "залишатися" },
+    "sentence": "We stay at home today"
+  },
+  "answer": "future"
+},
+{
+  "card1": {
+    "base": "win",
+    "past": "won",
+    "translation": { "ru": "выигрывать", "ua": "вигравати" },
+    "sentence": "They won the game yesterday"
+  },
+  "card2": {
+    "base": "play",
+    "past": "played",
+    "translation": { "ru": "играть", "ua": "грати" },
+    "sentence": "They play football every week"
+  },
+  "answer": "past"
+},
+{
+  "card1": {
+    "base": "drive",
+    "past": "drove",
+    "translation": { "ru": "водить", "ua": "керувати" },
+    "sentence": "She drives to work every day"
+  },
+  "card2": {
+    "base": "park",
+    "past": "parked",
+    "translation": { "ru": "парковать", "ua": "паркувати" },
+    "sentence": "She parked the car yesterday"
+  },
+  "answer": "present"
+},
+{
+  "card1": {
+    "base": "open",
+    "past": "opened",
+    "translation": { "ru": "открывать", "ua": "відкривати" },
+    "sentence": "The shop will open soon"
+  },
+  "card2": {
+    "base": "close",
+    "past": "closed",
+    "translation": { "ru": "закрывать", "ua": "закривати" },
+    "sentence": "The shop closes at 9 PM"
+  },
+  "answer": "future"
+},
+{
+  "card1": {
+    "base": "fall",
+    "past": "fell",
+    "translation": { "ru": "падать", "ua": "падати" },
+    "sentence": "He fell off his bike yesterday"
+  },
+  "card2": {
+    "base": "stand",
+    "past": "stood",
+    "translation": { "ru": "стоять", "ua": "стояти" },
+    "sentence": "He stands near the door"
+  },
+  "answer": "past"
+},
+{
+  "card1": {
+    "base": "wait",
+    "past": "waited",
+    "translation": { "ru": "ждать", "ua": "чекати" },
+    "sentence": "I wait for the bus every morning"
+  },
+  "card2": {
+    "base": "arrive",
+    "past": "arrived",
+    "translation": { "ru": "прибывать", "ua": "прибувати" },
+    "sentence": "I arrived late yesterday"
+  },
+  "answer": "present"
+},
+{
+  "card1": {
+    "base": "send",
+    "past": "sent",
+    "translation": { "ru": "отправлять", "ua": "надсилати" },
+    "sentence": "I will send the message later"
+  },
+  "card2": {
+    "base": "receive",
+    "past": "received",
+    "translation": { "ru": "получать", "ua": "отримувати" },
+    "sentence": "I receive emails every day"
+  },
+  "answer": "future"
+},
+{
+  "card1": {
+    "base": "teach",
+    "past": "taught",
+    "translation": { "ru": "учить (кого-то)", "ua": "вчити (когось)" },
+    "sentence": "He taught me English yesterday"
+  },
+  "card2": {
+    "base": "learn",
+    "past": "learned",
+    "translation": { "ru": "учить (самому)", "ua": "вчитися" },
+    "sentence": "He learns new words every day"
+  },
+  "answer": "past"
+}
+]

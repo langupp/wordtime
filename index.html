@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WordTime</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="title">WordTime</div>
+    <button class="lang-btn">🌐 RU</button>
+  </div>
+
+<div class="swipe-hint-bar">
+  ⬅ Past   ⬆ Present   ➡ Future
+</div>
+
+  <!-- Card -->
+<!-- Card -->
+<div class="container">
+  <div class="cards-container">
+
+    <div class="card" id="card1">
+      <div class="card-content">
+
+        <div class="top-line" id="topLine1"></div>
+        <div class="second-line" id="secondLine1"></div>
+        <div class="sentence" id="sentence1"></div>
+        <div class="task" id="task1"></div>
+
+      </div>
+    </div>
+
+    <div class="card" id="card2">
+      <div class="card-content">
+
+        <div class="top-line" id="topLine2"></div>
+        <div class="second-line" id="secondLine2"></div>
+        <div class="sentence" id="sentence2"></div>
+        <div class="task" id="task2"></div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+  
+  <div class="modal" id="modal">
+  <div class="modal-content">
+    <button class="close-btn" id="closeModal">✖</button>
+
+    <div id="modalText"></div>
+  </div>
+</div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <button id="futi">ℹ️ Info</button>
+    <button id="futh">💡 Help</button>
+  </div>
+  
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
